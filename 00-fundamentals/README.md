@@ -5,8 +5,8 @@
 Study the fundamentals notes and pass the comparator gate. This phase contains learning tasks rather than the standard 10-problem set.
 
 ## Checklist
-- [ ] Time and Space Complexity
-- [ ] Big-O, Big-Omega and Big-Theta
+- [✅] Time and Space Complexity
+- [✅] Big-O, Big-Omega and Big-Theta
 - [ ] Java Arrays and Strings for DSA
 - [ ] ArrayList
 - [ ] HashMap
