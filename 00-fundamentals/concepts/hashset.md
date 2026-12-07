@@ -1,0 +1,15 @@
+# HashSet
+
+## Learning objective
+Uniqueness, membership checks, and set-based reasoning.
+
+## Notes
+- Definition:
+- Why it is useful:
+- Core operations / mechanics:
+- Common mistakes:
+- Example / dry run:
+
+## Check yourself
+- Can I explain this without notes?
+- Can I implement or use it correctly in Java?
